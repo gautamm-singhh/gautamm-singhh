@@ -1,5 +1,5 @@
 <h1 align="center">Hey 👋, I'm Gautam Kumar Singh</h1>
-<h3 align="center">Final Year B.Tech (ECE) @ NIT Uttarakhand | Aspiring SDE</h3>
+<h3 align="center"> B.Tech (ECE) @ NIT Uttarakhand | Aspiring SDE</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gautammm/">
