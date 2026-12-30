@@ -16,7 +16,7 @@
 ---
 
 ## 🚀 About Me
-- 🎓 Final-year **B.Tech (ECE)** student at **NIT Uttarakhand**
+- 🎓  **B.Tech (ECE)** student at **NIT Uttarakhand**
 - 🧠 Solved **400+ DSA problems** on LeetCode using **C++**
 - 💻 Interested in **Full Stack Development & AI-powered applications**
 - 🎯 Actively looking for **SDE / Internship opportunities**
